@@ -1,0 +1,9 @@
+{
+  "name": "日記とToDo",
+  "short_name": "日記ToDo",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#fff7ed",
+  "theme_color": "#fff7ed",
+  "lang": "ja"
+}
